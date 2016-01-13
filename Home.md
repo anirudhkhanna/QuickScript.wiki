@@ -13,3 +13,6 @@ In 2015, I started working on a chatbot in AIML and was really impressed by the 
 
 ### The QuickScript Engine
 One can run QuickScript code in the QS Engine, which is written in C and compiled on the GNU GCC Compiler.
+
+### How to Use?
+Read on: [Working With QuickScript](https://github.com/anirudhkhanna/QuickScript/wiki/Working-With-QuickScript)
