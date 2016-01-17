@@ -1,4 +1,4 @@
-This wiki is intended to demonstrate the usage of QuickScript and its features. You may also download the book "Coding With QuickScript" bundled in the documentation of this project.
+This wiki is intended to demonstrate the usage of QuickScript and its features. You may also [download the book](https://github.com/anirudhkhanna/QuickScript/raw/master/Coding%20With%20QuickScript.pdf) "Coding With QuickScript" bundled in the documentation of this project.
 
 # First Steps
 
